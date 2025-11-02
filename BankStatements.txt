@@ -1,0 +1,29 @@
+Account Holder: Sara Loosu
+Account Number: MB2025272792
+Email: 24uca143@anjaconline.org
+Mobile: 1234567890
+Balance: 130000.0
+--------------------------------------------------
+Transactions:
+Transaction ID: f6953924-3970-4321-a6e2-95e9ffd3fd88, Account No: MB2025272792, Deposit: 100000.0, Withdraw: 0.0, Date: 2025-11-02
+Transaction ID: debdaab6-cfa8-47c7-ab6b-1ee2ecdc9349, Account No: MB2025272792, Deposit: 50000.0, Withdraw: 0.0, Date: 2025-11-02
+Transaction ID: 53e3f533-0856-4527-a175-0a2df8986be9, Account No: MB2025272792, Deposit: 0.0, Withdraw: 25000.0, Date: 2025-11-02
+Transaction ID: 344ba609-acf1-4d6d-9ff5-817222bb63e4, Account No: MB2025272792, Deposit: 0.0, Withdraw: 10000.0, Date: 2025-11-02
+Transaction ID: 00249744-5924-4eb0-a6e3-e95a54dc3bbe, Account No: MB2025272792, Deposit: 15000.0, Withdraw: 0.0, Date: 2025-11-02
+Transaction ID: ac4b76da-5023-42de-88c4-4757afb8521e, Account No: MB2025272792, Deposit: 0.0, Withdraw: 50000.0, Date: 2025-11-02
+Transaction ID: c4f3680c-e0c4-4ed3-bd82-cb0edff3082b, Account No: MB2025272792, Deposit: 50000.0, Withdraw: 0.0, Date: 2025-11-02
+
+
+Account Holder: Loki
+Account Number: MB2025485747
+Email: 24uca143@anjaconline.org
+Mobile: 1234567890
+Balance: 70000.0
+--------------------------------------------------
+Transactions:
+Transaction ID: 3494ad97-c0a5-4f0a-857c-c58c8757b2cc, Account No: MB2025485747, Deposit: 50000.0, Withdraw: 0.0, Date: 2025-11-02
+Transaction ID: 3e5da5e1-f28b-4b06-8c6d-35b789401812, Account No: MB2025485747, Deposit: 20000.0, Withdraw: 0.0, Date: 2025-11-02
+Transaction ID: 2672ad05-5314-473a-882f-6abf85ea6fe3, Account No: MB2025485747, Deposit: 50000.0, Withdraw: 0.0, Date: 2025-11-02
+Transaction ID: 4d882b38-553b-4f8d-84c1-6e26061251db, Account No: MB2025485747, Deposit: 0.0, Withdraw: 50000.0, Date: 2025-11-02
+
+
